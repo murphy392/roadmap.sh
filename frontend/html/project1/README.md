@@ -11,4 +11,4 @@ Create a single-page HTML CV to showcase your career history
 - [x] Open Graph (OG) Tags: Add OG tags for better social media sharing
 - [x] Favicon: add a favicon for your CV page
 
-https://roadmap.sh/projects/single-page-cv
+[Project Page](https://roadmap.sh/projects/single-page-cv)
