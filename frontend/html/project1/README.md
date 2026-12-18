@@ -4,7 +4,7 @@
 
 Create a single-page HTML CV to showcase your career history
 
-[Project Page]([https://roadmap.sh/projects/single-page-cv](https://roadmap.sh/projects/single-page-cv))
+[https://roadmap.sh/projects/single-page-cv](https://roadmap.sh/projects/single-page-cv)
 
 ## Requirements
 
